@@ -1,0 +1,51 @@
+/* 
+
+1. sum of the two integer 
+2. Relation between interger and string
+3. sum two number and print message (type coercion)
+4. Accept and print the number
+5. swap two variables via a 3 methods
+6. Math function in JS
+7. calculate area and perimeter of rectanagle
+
+********** VIDEO  2 ************
+8. Valid voter
+9. Shop Discount
+10. Electricity Bill
+11. INR demoninator
+-- Ternary operator
+-- Nested ternary operator
+--switch and One case handling multiple values
+-- switch case can't handle float value because it's precision issues
+
+
+************* VIDEO 3 *************
+--LOOP
+--FOR LOOP
+
+13. print n hello words
+14. one to n number and vice versa
+15. sum of n natural numbers and factorial of number
+16. Factors of Numbers
+17. Prime Number
+
+--BREAK AND CONTINUE
+WHILE LOOP
+18. Sum of Digit
+19. reverse of number
+20. strong number
+
+-- DO WHILE LOOP
+21. repeat hello
+22. calculator
+23. Guess the number
+
+---------------------- VIDEO 4 -----------------\
+24. Right angle triangle
+
+----------------------- VIDEO 5 6 -----------------
+Array and it's question
+
+-------------------------  STRING  -------------------
+
+*/
