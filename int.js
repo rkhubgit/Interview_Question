@@ -131,4 +131,27 @@
 //SETTIMEOUT, FETCH, CONSOLE, DOM API'S LOCAL STORAGE, LOCATION
 
 
+// ***************** EVENT LOOP IN JS
+// The event loop is the most important part of  the javascript that enable the asynchronous
+// programming and handling task efficiently.
+//since the JS is single threaded lang it uses the event loop to manage the execution of multiple 
+// tasks without blocking the main thread.
+
+// Event loop manage the CallStack and Microtask and callback queue.
+// when callstack is empty than it's push the microtask for callback queue into the callstack.
+
+// MICROTAKS QUEUE
+// All the callback function comes throw the promises that is enter to the microtask queue.
+
+// console.log("start");
+// setTimeout(() => {
+//     console.log("timeout end.")
+// }, 0);
+// Promise.resolve().then((() =>{
+//     console.log("promise resolved.")
+// }))
+// console.log("end.") 
+// O/p => start, end, Promise resolved, timeout end.
+
+
 
