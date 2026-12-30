@@ -458,6 +458,9 @@
 
 
 //*********************************  DEBOUNCING ********************************
+// Debouncing and throttling are used for performance optimization technique.
+// Debouncing and throttling apply the rate limit of the execution of the function.
+// If the diff b/w two keypress is greater than certain of time (like 300ms) than call the API's function.
 // Debouncing is a technique where you deleay the execution untill after a creation amount of time has passed.
 // This is useful if you have a frequently used function --say a scroll or resize event lisnter and don't want to trigger it too
 // frequently because that might slow the browser.
@@ -467,6 +470,7 @@
 // Inside that we have use the time delay b/w the user typed the value.
 
 // ******************************  THROTTLE *******************************
+// If the diff b/w two function call diff b/w greater than certain time (like 300ms) than call the API's
 // Throttle is a similar technique to debouncing but instead of delaying the execution of a function it limit the rate at which a function.
 // This is usefull when a function such as mousemove or keydown event listner. may be called repeatlly but need not be run each time.
 
