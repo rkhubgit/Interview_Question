@@ -95,23 +95,55 @@ DEBOUNCING AND THROTTLING
 
 // Debouncing in javascript
 
-let counter = 0;
-const getData = () =>{
-    console.log('Fetching the data!' + counter++);
-}
+// let counter = 0;
+// const getData = () =>{
+//     console.log('Fetching the data!' + counter++);
+// }
 
-const debounce = function(fn, d) {
-    let timer;
-    return function(){
+// const debounce = function(fn, d) {
+//     let timer;
+//     return function(){
 
     
-    let context = this,
-    args = arguments;
-    clearTimeout(timer);
-    timer = setTimeout(() => {
-        getData.apply(context,arguments)
-    }, d);
-} 
-} 
+//     let context = this,
+//     args = arguments;
+//     clearTimeout(timer);
+//     timer = setTimeout(() => {
+//         getData.apply(context,arguments)
+//     }, d);
+// } 
+// } 
 
-const betterFunction = debounce(getData, 300);
+// const betterFunction = debounce(getData, 300);
+
+
+// THROTTLING IN JAVASCRIPT
+const loggerFunc = () => {
+    console.log("Throttle function");
+}
+
+const throttle = (fn, limit) => {
+    let flag = true;
+    return function(){
+        let context = this,
+        args = arguments;
+        if(flag){
+            fn.apply(context, arguments);
+            flag = false;
+            setTimeout(() => {
+                flag = true;
+            }, limit);
+        }
+    }
+}
+
+const betterLoggerFunction = throttle(loggerFunc, 1000);
+window.addEventListener ("resize ", betterLoggerFunction)
+
+// This is the normal Function without Throttling check the console for the diff b/w the call or normal function and throttle function.
+
+const normalFun = () => {
+    console.log("Normal Function");
+}
+
+window.addEventListener("resized...." , normalFun)
